@@ -25,37 +25,27 @@
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="wordmark" href="/">Alex Reis</a>
-    <nav>
-      <a href="#posts">Posts</a>
-      <a href="#research">Research</a>
-      <button id="theme-toggle" class="theme-toggle" type="button"
-              aria-label="Toggle dark mode">
-        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
-        </svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
-          <circle cx="12" cy="12" r="4.5"/>
-          <path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/>
-        </svg>
-      </button>
-    </nav>
-  </header>
+  <!-- Light/dark toggle (top-right corner) -->
+  <button id="theme-toggle" class="theme-toggle" type="button"
+          aria-label="Toggle dark mode">
+    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+    </svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="12" r="4.5"/>
+      <path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/>
+    </svg>
+  </button>
 
   <main>
     <!-- Intro -->
     <section class="intro">
-      <img class="headshot" src="/assets/headshot.jpg" alt="Alex Reis"
-           width="96" height="96">
-      <div>
-        <h1>Alex Reis</h1>
-        <p class="lede">
-          Synthetic biologist and protein engineer. Lorem ipsum dolor sit
-          amet, consectetur adipiscing elit, sed do eiusmod tempor
-          incididunt ut labore et dolore magna aliqua.
-        </p>
-      </div>
+      <h1>Alex Reis</h1>
+      <p class="lede">
+        Synthetic biologist and protein engineer. Lorem ipsum dolor sit
+        amet, consectetur adipiscing elit, sed do eiusmod tempor
+        incididunt ut labore et dolore magna aliqua.
+      </p>
     </section>
 
     <section class="about">
@@ -117,29 +107,28 @@
           All publications on Google Scholar&nbsp;&#8599;</a>
       </p>
     </section>
-  </main>
 
-  <!-- Footer with social icons -->
-  <footer class="site-footer">
-    <div class="socials">
-      <a href="https://github.com/reisalex" aria-label="GitHub">
-        <svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
-      </a>
-      <a href="https://scholar.google.com/citations?user=ZsqVKJwAAAAJ" aria-label="Google Scholar">
-        <svg viewBox="0 0 24 24"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.9 3.9A8 8 0 0 1 12 9a8 8 0 0 1 7.1 4.4L24 9.5z"/></svg>
-      </a>
-      <a href="https://www.linkedin.com/in/alex-reis-33391864/" aria-label="LinkedIn">
-        <svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
-      </a>
-      <a href="https://x.com/alexcampreis" aria-label="X (Twitter)">
-        <svg viewBox="0 0 24 24"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.9 2.3h7l4.8 6.3 5.5-6.3zm-1.2 17.9h1.9L7 4.2H5z"/></svg>
-      </a>
-      <a href="mailto:alexcampreis@gmail.com" aria-label="Email">
-        <svg viewBox="0 0 24 24"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm10 8.2L3.6 6H3v.9l9 6.7 9-6.7V6h-.6z"/></svg>
-      </a>
-    </div>
-    <p>&copy; <span id="year">2026</span> Alex Reis</p>
-  </footer>
+    <!-- Text links to other profiles -->
+    <section id="elsewhere">
+      <h2>Elsewhere</h2>
+      <p class="links">
+        <a href="https://www.linkedin.com/in/alex-reis-33391864/">LinkedIn</a>
+        <a href="https://github.com/reisalex">GitHub</a>
+        <a href="https://scholar.google.com/citations?user=ZsqVKJwAAAAJ">Scholar</a>
+        <a href="https://x.com/alexcampreis">X</a>
+        <a href="mailto:alexcampreis@gmail.com">Email</a>
+      </p>
+    </section>
+
+    <!-- Open source -->
+    <section id="open-source">
+      <h2>Open source</h2>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. See my
+        work on <a href="https://github.com/reisalex">GitHub&nbsp;&#8599;</a>
+      </p>
+    </section>
+  </main>
 
   <script src="/assets/main.js"></script>
 </body>

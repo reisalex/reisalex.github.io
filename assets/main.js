@@ -8,7 +8,4 @@
     root.dataset.theme = next;
     localStorage.setItem("theme", next);
   });
-
-  // Keep the footer year current.
-  document.getElementById("year").textContent = new Date().getFullYear();
 })();
