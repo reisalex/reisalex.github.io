@@ -85,14 +85,6 @@ a:hover { text-decoration-color: var(--accent); color: var(--accent); }
 [data-theme="dark"] .icon-moon { display: none; }
 
 /* ---------- Intro ---------- */
-.intro { display: flex; align-items: center; gap: 1.5rem; }
-.headshot {
-  flex: none;
-  width: 96px;
-  height: 96px;
-  border-radius: 50%;
-  object-fit: cover;
-}
 h1 {
   margin: 0 0 0.25rem;
   font-size: 2rem;
@@ -169,6 +161,5 @@ h2 {
 /* ---------- Small screens ---------- */
 @media (max-width: 30rem) {
   body { font-size: 1.0625rem; }
-  .intro { flex-direction: column; align-items: flex-start; }
   .site-footer { flex-direction: column-reverse; gap: 1rem; }
 }

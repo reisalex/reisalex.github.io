@@ -15,4 +15,3 @@ python3 -m http.server 8000
 - `index.html` - the whole site (intro, Posts, Research, footer socials)
 - `assets/style.css` - styles; light/dark colors are CSS variables at top
 - `assets/main.js` - light/dark toggle (saved in localStorage)
-- `assets/headshot.jpg` - 480px headshot
