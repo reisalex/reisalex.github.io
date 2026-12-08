@@ -142,6 +142,7 @@ h2 {
   color: var(--muted);
 }
 .pubs .venue a { color: var(--muted); }
+.coming-soon { margin: 0; color: var(--muted); font-style: italic; }
 .more { margin-top: 1rem; font-family: var(--sans); font-size: 0.9rem; }
 .more a { color: var(--muted); }
 
