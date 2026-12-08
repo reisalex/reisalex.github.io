@@ -17,9 +17,6 @@
       var dark = saved ? saved === "dark"
         : window.matchMedia("(prefers-color-scheme: dark)").matches;
       document.documentElement.dataset.theme = dark ? "dark" : "light";
-      // Preview the sans-serif variant with ?style=sans
-      var style = new URLSearchParams(location.search).get("style");
-      if (style) document.documentElement.dataset.style = style;
     })();
   </script>
 
