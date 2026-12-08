@@ -12,6 +12,6 @@ python3 -m http.server 8000
 
 ## Layout
 
-- `index.html` - the whole site (intro, Posts, Research, footer socials)
+- `index.html` - the whole site (bio, Posts, Selected research, Elsewhere, Open source)
 - `assets/style.css` - styles; light/dark colors are CSS variables at top
 - `assets/main.js` - light/dark toggle (saved in localStorage)
