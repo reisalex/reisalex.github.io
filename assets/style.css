@@ -33,7 +33,7 @@ html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0 auto;
   max-width: calc(var(--measure) + 3rem);
-  padding: 6rem 1.5rem 6rem;
+  padding: 2rem 1.5rem 6rem;
   background: var(--bg);
   color: var(--text);
   font-family: var(--body-font);
@@ -55,11 +55,14 @@ a {
 }
 a:hover { text-decoration-color: var(--accent); color: var(--accent); }
 
-/* ---------- Theme toggle (fixed, top-right) ---------- */
+/* ---------- Theme toggle (in page flow, top-right of column) ---------- */
+.masthead {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1.5rem;
+}
+
 .theme-toggle {
-  position: fixed;
-  top: 1.25rem;
-  right: 1.25rem;
   display: grid;
   place-items: center;
   width: 2rem;
@@ -145,5 +148,4 @@ h2 {
 /* ---------- Small screens ---------- */
 @media (max-width: 30rem) {
   body { font-size: 1.0625rem; }
-  body { padding-top: 4.5rem; }
 }

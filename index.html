@@ -26,17 +26,19 @@
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
-  <!-- Light/dark toggle (top-right corner) -->
-  <button id="theme-toggle" class="theme-toggle" type="button"
-          aria-label="Toggle dark mode">
-    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
-    </svg>
-    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
-      <circle cx="12" cy="12" r="4.5"/>
-      <path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/>
-    </svg>
-  </button>
+  <!-- Light/dark toggle, right-aligned above the name -->
+  <header class="masthead">
+    <button id="theme-toggle" class="theme-toggle" type="button"
+            aria-label="Toggle dark mode">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+      </svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="4.5"/>
+        <path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/>
+      </svg>
+    </button>
+  </header>
 
   <main>
     <!-- Intro -->
@@ -48,7 +50,7 @@
     <section class="about">
       <p>
         Alex Reis is an Associate Director at
-        <a href="https://manifold.bio/">Manifold Bio</a>, a George Church
+        <a href="https://manifold.bio/" target="_blank" rel="noopener noreferrer">Manifold Bio</a>, a George Church
         spinout that uses multiplexing to screen thousands of antibodies
         simultaneously in vivo.
       </p>
@@ -98,28 +100,28 @@
       <h2>Selected research</h2>
       <ul class="pubs">
         <li>
-          <a href="https://patents.google.com/patent/US20220290132A1/en">
+          <a href="https://patents.google.com/patent/US20220290132A1/en" target="_blank" rel="noopener noreferrer">
             Engineered CRISPR/Cas9 systems for simultaneous
             long-term regulation of multiple
             targets&nbsp;&#8599;</a>
           <span class="venue">U.S. Patent Application 17/633,321 &middot; 2022</span>
         </li>
         <li>
-          <a href="https://pubs.acs.org/doi/10.1021/acssynbio.0c00394">
+          <a href="https://pubs.acs.org/doi/10.1021/acssynbio.0c00394" target="_blank" rel="noopener noreferrer">
             An automated model test system for systematic
             development and improvement of gene expression
             models&nbsp;&#8599;</a>
           <span class="venue">ACS Synthetic Biology &middot; 2020</span>
         </li>
         <li>
-          <a href="https://www.nature.com/articles/s41587-020-0584-2">
+          <a href="https://www.nature.com/articles/s41587-020-0584-2" target="_blank" rel="noopener noreferrer">
             Automated design of thousands of nonrepetitive parts
             for engineering stable genetic
             systems&nbsp;&#8599;</a>
           <span class="venue">Nature Biotechnology &middot; 2020</span>
         </li>
         <li>
-          <a href="https://www.nature.com/articles/s41587-019-0286-9">
+          <a href="https://www.nature.com/articles/s41587-019-0286-9" target="_blank" rel="noopener noreferrer">
             Simultaneous repression of multiple bacterial genes
             using nonrepetitive extra-long sgRNA
             arrays&nbsp;&#8599;</a>
@@ -127,7 +129,7 @@
         </li>
       </ul>
       <p class="more">
-        <a href="https://scholar.google.com/citations?user=ZsqVKJwAAAAJ">
+        <a href="https://scholar.google.com/citations?user=ZsqVKJwAAAAJ" target="_blank" rel="noopener noreferrer">
           All publications on Google Scholar&nbsp;&#8599;</a>
       </p>
     </section>
@@ -136,10 +138,10 @@
     <section id="elsewhere">
       <h2>Elsewhere</h2>
       <p class="links">
-        <a href="https://www.linkedin.com/in/alex-reis-33391864/">LinkedIn</a>
-        <a href="https://github.com/reisalex">GitHub</a>
-        <a href="https://scholar.google.com/citations?user=ZsqVKJwAAAAJ">Scholar</a>
-        <a href="https://x.com/alexcampreis">X</a>
+        <a href="https://www.linkedin.com/in/alex-reis-33391864/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/reisalex" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://scholar.google.com/citations?user=ZsqVKJwAAAAJ" target="_blank" rel="noopener noreferrer">Scholar</a>
+        <a href="https://x.com/alexcampreis" target="_blank" rel="noopener noreferrer">X</a>
         <a href="mailto:alexcampreis@gmail.com">Email</a>
       </p>
     </section>
@@ -149,7 +151,7 @@
       <h2>Open source</h2>
       <p>
         Lorem ipsum dolor sit amet, consectetur adipiscing elit. See my
-        work on <a href="https://github.com/reisalex">GitHub&nbsp;&#8599;</a>
+        work on <a href="https://github.com/reisalex" target="_blank" rel="noopener noreferrer">GitHub&nbsp;&#8599;</a>
       </p>
     </section>
   </main>
