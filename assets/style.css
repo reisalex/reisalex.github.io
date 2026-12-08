@@ -110,6 +110,8 @@ h2 {
 }
 
 .entries, .pubs { margin: 0; padding: 0; list-style: none; }
+.projects { margin: 0; padding-left: 1.2em; }
+.projects li { padding: 0.25rem 0; }
 
 /* Posts: title left, date right */
 .entries li {
