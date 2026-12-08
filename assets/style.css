@@ -139,6 +139,7 @@ h2 {
   font-size: 0.85rem;
   color: var(--muted);
 }
+.pubs .venue a { color: var(--muted); }
 .more { margin-top: 1rem; font-family: var(--sans); font-size: 0.9rem; }
 .more a { color: var(--muted); }
 
